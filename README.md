@@ -47,7 +47,7 @@ Every tool runs the same way: send its input as JSON and get rows back. The exam
 | [Compare Reviews Across Trustpilot, Google and Tripadvisor](https://apify.com/vncntlabs/review-monitor) | Local & Market Data | $0.0005 per review (+ $0.001 per business, including comparison rows and Tripadvisor search places) | [25-review-monitor-tripadvisor-search](25-review-monitor-tripadvisor-search) |
 | [Trustpilot Company Comparison: Ratings, Replies & Trend](https://apify.com/vncntlabs/trustpilot-company-comparison) | Local & Market Data | $0.005 start, $0.001 per comparison row or search hit, $0.0005 per review | [20-trustpilot-company-comparison](20-trustpilot-company-comparison) |
 | [Google Play & App Store Reviews Scraper](https://apify.com/vncntlabs/app-reviews-scraper) | Local & Market Data | $0.0001 per Google Play review ($0.00015 App Store) | curl below |
-| [Google Jobs Scraper & API](https://apify.com/vncntlabs/google-jobs-scraper) | Local & Market Data | $0.002 per job | curl below |
+| [Google Jobs Scraper & API](https://apify.com/vncntlabs/google-jobs-scraper) | Local & Market Data | $0.002 per job (company roll-up rows free) | [26-google-jobs-hiring-companies](26-google-jobs-hiring-companies) |
 | [Google Hotels Scraper](https://apify.com/vncntlabs/google-hotels-scraper) | Local & Market Data | $0.002 per hotel | curl below |
 | [eBay, Etsy & Amazon FBA Fee Calculator (MCP + API)](https://apify.com/vncntlabs/shoptrueprofit-fee-mcp) | Fee & Profit | $0.005 per fee calculation | curl below |
 
@@ -78,6 +78,7 @@ Prices are from each tool's Store page on Nov 11, 2026. The Store page is always
 | [`23-amazon-offers-monitor`](23-amazon-offers-monitor) | A daily who's-selling-my-ASIN check: one verdict per ASIN (ACT, WATCH, OK), allowlist, baseline first, debounced Buy Box, price floor (tutorial coming soon) | [Amazon Offers & Hijacker Monitor](https://apify.com/vncntlabs/amazon-offers-monitor) |
 | [`24-kdp-category-picker`](24-kdp-category-picker) | Niche keyword in: your 3 best relevant, winnable KDP categories with path, #1 and #10 BSR, your landing rank and a reason; confirm mode for daily reads (tutorial coming soon) | [KDP Category Picker](https://apify.com/vncntlabs/kdp-category-finder) |
 | [`25-review-monitor-tripadvisor-search`](25-review-monitor-tripadvisor-search) | No Tripadvisor link? Search by name and city: places with exact path, rating and review count, then reviews by path for the ones you pick (tutorial coming soon) | [Review Monitor](https://apify.com/vncntlabs/review-monitor) |
+| [`26-google-jobs-hiring-companies`](26-google-jobs-hiring-companies) | Companies that are hiring: one row per company with job count, titles, places and a verified domain when an apply link proves it | [Google Jobs Scraper](https://apify.com/vncntlabs/google-jobs-scraper) |
 
 ## Setup
 
