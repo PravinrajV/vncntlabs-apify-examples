@@ -1,6 +1,6 @@
 # 27 · SAM.gov Contract Opportunities: federal bids by NAICS and keyword
 
-Checking SAM.gov by hand every morning is slow, and the personal API key stops at 10 requests a day. This Actor reads SAM.gov's own public Contract Opportunities extract (the nightly file on the Data Services page), filters it by keyword, NAICS prefix, set-aside, state, agency and posted window, and returns open notices with days left and a link to the notice. Turn on **Only new** with a monitor name and a daily schedule gives you just the notices you haven't seen.
+Checking SAM.gov by hand every morning is slow, and the official API needs a key tied to a SAM.gov account. This Actor reads SAM.gov's own public Contract Opportunities extract (the nightly file on the Data Services page), filters it by keyword, NAICS prefix, set-aside, state, agency and posted window, and returns open notices with days left and a link to the notice. Turn on **Only new** with a monitor name and a daily schedule gives you just the notices you haven't seen.
 
 - **Actor:** [`vncntlabs/sam-gov-contract-opportunities`](https://apify.com/vncntlabs/sam-gov-contract-opportunities)
 - **Price:** $0.005 per run that returns results, $0.001 per opportunity. Runs that match nothing aren't charged.
