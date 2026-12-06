@@ -42,7 +42,7 @@ Every tool runs the same way: send its input as JSON and get rows back. The exam
 | [Shopify Products Scraper: Prices, Variants, Stock & Launches](https://apify.com/vncntlabs/shopify-products-scraper) | Seller Tools | $0.0005 per product (+ $0.005 per run) | [12-shopify-products-scraper](12-shopify-products-scraper) |
 | [YouTube Transcript Scraper](https://apify.com/vncntlabs/youtube-transcript-scraper) | YouTube Data | $0.005 per transcript ($0.008 fast mode; videos without captions free) | [05-youtube-transcripts](05-youtube-transcripts) |
 | [YouTube Search & Comments Scraper](https://apify.com/vncntlabs/youtube-search-scraper) | YouTube Data | $0.0005 per video (+ $0.001 per search page) | curl below |
-| [Local Business Leads from Google Maps](https://apify.com/vncntlabs/local-business-leads) | Local & Market Data | $0.002 per lead | curl below |
+| [Local Business Leads from Google Maps](https://apify.com/vncntlabs/local-business-leads) | Local & Market Data | $0.002 per lead (+ $0.005 per run) | [29-local-business-leads](29-local-business-leads) |
 | [Website Contact Scraper: Business Emails, Phones & Socials](https://apify.com/vncntlabs/website-contact-scraper) | Local & Market Data | $0.002 per website with contacts (+ $0.005 per run) | [14-website-contact-scraper](14-website-contact-scraper) |
 | [Compare Reviews Across Trustpilot, Google and Tripadvisor](https://apify.com/vncntlabs/review-monitor) | Local & Market Data | $0.0005 per review (+ $0.001 per business, including comparison rows and Tripadvisor search places) | [25-review-monitor-tripadvisor-search](25-review-monitor-tripadvisor-search) |
 | [Trustpilot Company Comparison: Ratings, Replies & Trend](https://apify.com/vncntlabs/trustpilot-company-comparison) | Local & Market Data | $0.005 start, $0.001 per comparison row or search hit, $0.0005 per review | [20-trustpilot-company-comparison](20-trustpilot-company-comparison) |
@@ -83,6 +83,7 @@ Prices are from each tool's Store page on Nov 11, 2026. The Store page is always
 | [`26-google-jobs-hiring-companies`](26-google-jobs-hiring-companies) | Companies that are hiring: one row per company with job count, titles, places and a verified domain when an apply link proves it | [Google Jobs Scraper](https://apify.com/vncntlabs/google-jobs-scraper) |
 | [`27-sam-gov-contract-opportunities`](27-sam-gov-contract-opportunities) | Open federal bids from SAM.gov's public nightly extract by keyword, NAICS, set-aside, state and agency, with days left; only-new mode for daily alerts (tutorial coming soon) | [SAM.gov Contract Opportunities](https://apify.com/vncntlabs/sam-gov-contract-opportunities) |
 | [`28-uk-visa-sponsors`](28-uk-visa-sponsors) | Employer names in: the matching Home Office licensed sponsor with a 0-100 confidence, town, visa routes and rating; browse by town, route or rating; daily added/removed/changed feed (tutorial coming soon) | [UK Visa Sponsor Checker](https://apify.com/vncntlabs/uk-visa-sponsors) |
+| [`29-local-business-leads`](29-local-business-leads) | Google Maps leads without a browser scraper: businesses by category and city with phone, website, rating and claimed status; no-website + unclaimed prospects, low-rated prospects (tutorial coming soon) | [Local Business Leads from Google Maps](https://apify.com/vncntlabs/local-business-leads) |
 
 ## Setup
 
