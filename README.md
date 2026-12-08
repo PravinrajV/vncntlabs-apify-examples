@@ -84,6 +84,7 @@ Prices are from each tool's Store page on Nov 11, 2026. The Store page is always
 | [`27-sam-gov-contract-opportunities`](27-sam-gov-contract-opportunities) | Open federal bids from SAM.gov's public nightly extract by keyword, NAICS, set-aside, state and agency, with days left; only-new mode for daily alerts (tutorial coming soon) | [SAM.gov Contract Opportunities](https://apify.com/vncntlabs/sam-gov-contract-opportunities) |
 | [`28-uk-visa-sponsors`](28-uk-visa-sponsors) | Employer names in: the matching Home Office licensed sponsor with a 0-100 confidence, town, visa routes and rating; browse by town, route or rating; daily added/removed/changed feed (tutorial coming soon) | [UK Visa Sponsor Checker](https://apify.com/vncntlabs/uk-visa-sponsors) |
 | [`29-local-business-leads`](29-local-business-leads) | Google Maps leads without a browser scraper: businesses by category and city with phone, website, rating and claimed status; no-website + unclaimed prospects, low-rated prospects (tutorial coming soon) | [Local Business Leads from Google Maps](https://apify.com/vncntlabs/local-business-leads) |
+| [`30-ksv-local-volumes`](30-ksv-local-volumes) | City-level Google search volume for local SEO: one keyword list in several cities, states or metros, a city x keyword table and a ranking of the places (tutorial coming soon) | [Keyword Search Volume](https://apify.com/vncntlabs/keyword-search-volume) |
 
 ## Setup
 
