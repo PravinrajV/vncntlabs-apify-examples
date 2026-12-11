@@ -2,7 +2,7 @@
 
 Minimal, runnable code for calling VNCNT Labs tools through the Apify API. The numbered folders have the same call four ways: curl, Python (`apify-client`), Node.js (`apify-client`) and, where the tutorial uses it, an n8n workflow. The `mcp/` folder connects Claude, ChatGPT, Cursor or VS Code to the same tools through Apify's MCP server.
 
-## All 44 tools
+## All 45 tools
 
 Every tool runs the same way: send its input as JSON and get rows back. The example folders cover these tools in depth. For the rest, use the generic call below with the input from the tool's input schema page.
 
@@ -51,6 +51,7 @@ Every tool runs the same way: send its input as JSON and get rows back. The exam
 | [Google Hotels Scraper](https://apify.com/vncntlabs/google-hotels-scraper) | Local & Market Data | $0.002 per hotel | curl below |
 | [SAM.gov Contract Opportunities: Federal Bids by NAICS & Keyword](https://apify.com/vncntlabs/sam-gov-contract-opportunities) | Local & Market Data | $0.001 per opportunity (+ $0.005 per run with results) | [27-sam-gov-contract-opportunities](27-sam-gov-contract-opportunities) |
 | [UK Visa Sponsor Checker: Licensed Sponsors Lookup & Monitor](https://apify.com/vncntlabs/uk-visa-sponsors) | Local & Market Data | $0.001 per name checked, $0.0005 per sponsor listed, $0.002 per change (+ $0.005 per run) | [28-uk-visa-sponsors](28-uk-visa-sponsors) |
+| [FMCSA Insurance Lapse & New Authority Feed](https://apify.com/vncntlabs/fmcsa-authority-feed) | Local & Market Data | $0.004 per event (+ $0.005 per run) | [31-fmcsa-authority-feed](31-fmcsa-authority-feed) |
 | [eBay, Etsy & Amazon FBA Fee Calculator (MCP + API)](https://apify.com/vncntlabs/shoptrueprofit-fee-mcp) | Fee & Profit | $0.005 per fee calculation | curl below |
 
 Prices are from each tool's Store page on Nov 11, 2026. The Store page is always the current source.
@@ -85,6 +86,7 @@ Prices are from each tool's Store page on Nov 11, 2026. The Store page is always
 | [`28-uk-visa-sponsors`](28-uk-visa-sponsors) | Employer names in: the matching Home Office licensed sponsor with a 0-100 confidence, town, visa routes and rating; browse by town, route or rating; daily added/removed/changed feed (tutorial coming soon) | [UK Visa Sponsor Checker](https://apify.com/vncntlabs/uk-visa-sponsors) |
 | [`29-local-business-leads`](29-local-business-leads) | Google Maps leads without a browser scraper: businesses by category and city with phone, website, rating and claimed status; no-website + unclaimed prospects, low-rated prospects (tutorial coming soon) | [Local Business Leads from Google Maps](https://apify.com/vncntlabs/local-business-leads) |
 | [`30-ksv-local-volumes`](30-ksv-local-volumes) | City-level Google search volume for local SEO: one keyword list in several cities, states or metros, a city x keyword table and a ranking of the places (tutorial coming soon) | [Keyword Search Volume](https://apify.com/vncntlabs/keyword-search-volume) |
+| [`31-fmcsa-authority-feed`](31-fmcsa-authority-feed) | Trucking carriers whose insurance was just cancelled, with the last insurer and cancel date, reinstatements, and new authorities, by state; each event once per feed name (tutorial coming soon) | [FMCSA Insurance Lapse & New Authority Feed](https://apify.com/vncntlabs/fmcsa-authority-feed) |
 
 ## Setup
 
