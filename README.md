@@ -48,7 +48,7 @@ Every tool runs the same way: send its input as JSON and get rows back. The exam
 | [Trustpilot Company Comparison: Ratings, Replies & Trend](https://apify.com/vncntlabs/trustpilot-company-comparison) | Local & Market Data | $0.005 start, $0.001 per comparison row or search hit, $0.0005 per review | [20-trustpilot-company-comparison](20-trustpilot-company-comparison) |
 | [Google Play & App Store Reviews Scraper](https://apify.com/vncntlabs/app-reviews-scraper) | Local & Market Data | $0.0001 per Google Play review ($0.00015 App Store) | curl below |
 | [Google Jobs Scraper & API](https://apify.com/vncntlabs/google-jobs-scraper) | Local & Market Data | $0.002 per job (company roll-up rows free) | [26-google-jobs-hiring-companies](26-google-jobs-hiring-companies) |
-| [Google Hotels Scraper](https://apify.com/vncntlabs/google-hotels-scraper) | Local & Market Data | $0.002 per hotel | curl below |
+| [Google Hotels Scraper](https://apify.com/vncntlabs/google-hotels-scraper) | Local & Market Data | $0.002 per hotel (+ $0.005 per run) | [32-google-hotels-scraper](32-google-hotels-scraper) |
 | [SAM.gov Contract Opportunities: Federal Bids by NAICS & Keyword](https://apify.com/vncntlabs/sam-gov-contract-opportunities) | Local & Market Data | $0.001 per opportunity (+ $0.005 per run with results) | [27-sam-gov-contract-opportunities](27-sam-gov-contract-opportunities) |
 | [UK Visa Sponsor Checker: Licensed Sponsors Lookup & Monitor](https://apify.com/vncntlabs/uk-visa-sponsors) | Local & Market Data | $0.001 per name checked, $0.0005 per sponsor listed, $0.002 per change (+ $0.005 per run) | [28-uk-visa-sponsors](28-uk-visa-sponsors) |
 | [FMCSA Insurance Lapse & New Authority Feed](https://apify.com/vncntlabs/fmcsa-authority-feed) | Local & Market Data | $0.004 per event (+ $0.005 per run) | [31-fmcsa-authority-feed](31-fmcsa-authority-feed) |
@@ -87,6 +87,7 @@ Prices are from each tool's Store page on Nov 11, 2026. The Store page is always
 | [`29-local-business-leads`](29-local-business-leads) | Google Maps leads without a browser scraper: businesses by category and city with phone, website, rating and claimed status; no-website + unclaimed prospects, low-rated prospects (tutorial coming soon) | [Local Business Leads from Google Maps](https://apify.com/vncntlabs/local-business-leads) |
 | [`30-ksv-local-volumes`](30-ksv-local-volumes) | City-level Google search volume for local SEO: one keyword list in several cities, states or metros, a city x keyword table and a ranking of the places (tutorial coming soon) | [Keyword Search Volume](https://apify.com/vncntlabs/keyword-search-volume) |
 | [`31-fmcsa-authority-feed`](31-fmcsa-authority-feed) | Trucking carriers whose insurance was just cancelled, with the last insurer and cancel date, reinstatements, and new authorities, by state; each event once per feed name (tutorial coming soon) | [FMCSA Insurance Lapse & New Authority Feed](https://apify.com/vncntlabs/fmcsa-authority-feed) |
+| [`32-google-hotels-scraper`](32-google-hotels-scraper) | Google Hotels prices for a city and check-in dates: per-destination min, median and max, then each hotel with rank, nightly price, rating and a Google Hotels link (Python, Node, curl) | [Google Hotels Scraper](https://apify.com/vncntlabs/google-hotels-scraper) |
 
 ## Setup
 
